@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700&display=swap');
+
+.help-bg {
+  min-height: 100vh;
+  /* RESTORED: Your original purple gradient */
+  background: linear-gradient(180deg, #372ac5 0%, #fbfbfb 70%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Sora', sans-serif;
+  padding: 2rem;
+}
+
+.help-card {
+  width: 100%;
+  max-width: 600px;
+  /* CHANGED: Solid white background, no blur */
+  background: #ffffff; 
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  padding: 2.5rem;
+  /* Added a slightly deeper shadow so it stands out against the white BG */
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  /* Text color for the whole box */
+  color: #1a202c; 
+}
+
+.help-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: #1a202c; /* Black/Dark Gray */
+}
+
+.help-text {
+  font-size: 1rem;
+  margin-bottom: 1.5rem;
+  color: #4a5568;
+}
+
+.help-section h3 {
+  margin-bottom: 0.5rem;
+  font-size: 1rem;
+  color: #372ac5; /* Using your brand purple for headers */
+}
+
+.help-section li {
+  margin-bottom: 6px;
+  font-size: 0.9rem;
+  color: #2d3748;
+}
+
+.back-btn {
+  margin-top: 1rem;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 12px;
+  background: #372ac5;
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+  transition: opacity 0.2s;
+}
+
+.back-btn:hover {
+  opacity: 0.9;
+}
+
+.help-footer {
+  margin-top: 2rem;
+  font-size: 0.8rem;
+  color: #718096;
+  text-align: center;
+}
+
+.help-footer span {
+  color: #372ac5; /* Purple for the status labels */
+  font-weight: 600;
+}

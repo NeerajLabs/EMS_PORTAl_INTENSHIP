@@ -1,0 +1,6 @@
+node_modules
+.env
+firebase-key.json
+backend/firebase-key.json
+frontend/node_modules
+backend/node_modules

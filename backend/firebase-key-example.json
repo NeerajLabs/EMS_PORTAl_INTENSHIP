@@ -1,0 +1,7 @@
+{
+  "type": "service_account",
+  "project_id": "your-project-id",
+  "private_key_id": "xxxxxxxx",
+  "private_key": "YOUR_PRIVATE_KEY",
+  "client_email": "firebase-adminsdk@example.com"
+}
